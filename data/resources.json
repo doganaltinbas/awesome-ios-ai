@@ -16,8 +16,8 @@
       "license": "BSD-3-Clause",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 2416
+      "last_checked": "2026-12-15",
+      "stars": 2429
     },
     {
       "name": "john-rocky/coreai-model-zoo",
@@ -31,8 +31,8 @@
       "license": null,
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 468
+      "last_checked": "2026-12-15",
+      "stars": 469
     },
     {
       "name": "CYBRTRK2/coreai-model-zoo",
@@ -46,7 +46,7 @@
       "license": null,
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-15",
       "stars": 0
     },
     {
@@ -63,8 +63,8 @@
       "license": "Apache-2.0",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 994
+      "last_checked": "2026-12-15",
+      "stars": 997
     },
     {
       "name": "AppStorage/FoundationChat",
@@ -81,7 +81,7 @@
       "license": "MIT",
       "status": "stale",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-15",
       "stars": 0
     },
     {
@@ -97,9 +97,9 @@
         "note": "iOS Simulator"
       },
       "license": null,
-      "status": "active",
+      "status": "stale",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-15",
       "stars": 5
     },
     {
@@ -114,7 +114,7 @@
       "license": null,
       "status": "stale",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-15",
       "stars": 0
     },
     {
@@ -129,8 +129,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 16
+      "last_checked": "2026-12-15",
+      "stars": 17
     },
     {
       "name": "dromerosm/fm-smishing-bench",
@@ -144,7 +144,7 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-15",
       "stars": 1
     },
     {
@@ -159,8 +159,8 @@
       "license": "BSD-3-Clause",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 5471
+      "last_checked": "2026-12-15",
+      "stars": 5472
     },
     {
       "name": "john-rocky/CoreML-Models",
@@ -174,8 +174,8 @@
       "license": "Apache-2.0",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 1903
+      "last_checked": "2026-12-15",
+      "stars": 1907
     },
     {
       "name": "apple-aiml-research/ml-stable-diffusion",
@@ -190,8 +190,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 17962
+      "last_checked": "2026-12-15",
+      "stars": 17963
     },
     {
       "name": "apple-aiml-research/ml-ane-transformers",
@@ -205,8 +205,8 @@
       "license": null,
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 2751
+      "last_checked": "2026-12-15",
+      "stars": 2750
     },
     {
       "name": "huggingface/swift-coreml-diffusers",
@@ -220,7 +220,7 @@
       "license": "Apache-2.0",
       "status": "stale",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-15",
       "stars": 2747
     },
     {
@@ -235,7 +235,7 @@
       "license": "MIT",
       "status": "stale",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-15",
       "stars": 7084
     },
     {
@@ -250,8 +250,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 2109
+      "last_checked": "2026-12-15",
+      "stars": 2115
     },
     {
       "name": "ml-explore/mlx-swift-lm",
@@ -268,8 +268,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 888
+      "last_checked": "2026-12-15",
+      "stars": 903
     },
     {
       "name": "ml-explore/mlx-swift-examples",
@@ -286,8 +286,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 2707
+      "last_checked": "2026-12-15",
+      "stars": 2711
     },
     {
       "name": "ggml-org/llama.cpp",
@@ -301,8 +301,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 138038
+      "last_checked": "2026-12-15",
+      "stars": 139201
     },
     {
       "name": "mlc-ai/mlc-llm",
@@ -316,8 +316,8 @@
       "license": "Apache-2.0",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 23509
+      "last_checked": "2026-12-15",
+      "stars": 23452
     },
     {
       "name": "huggingface/swift-transformers",
@@ -334,8 +334,8 @@
       "license": "Apache-2.0",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 1367
+      "last_checked": "2026-12-15",
+      "stars": 1371
     },
     {
       "name": "argmaxinc/argmax-oss-swift",
@@ -352,8 +352,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 6482
+      "last_checked": "2026-12-15",
+      "stars": 6493
     },
     {
       "name": "ggml-org/whisper.cpp",
@@ -367,8 +367,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 55984
+      "last_checked": "2026-12-15",
+      "stars": 56114
     },
     {
       "name": "tucan9389/awesome-ml-demos-with-ios",
@@ -382,8 +382,8 @@
       "license": "MIT",
       "status": "stale",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
-      "stars": 1292
+      "last_checked": "2026-12-15",
+      "stars": 1293
     },
     {
       "name": "onmyway133/awesome-machine-learning",
@@ -397,7 +397,7 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-07",
+      "last_checked": "2026-12-15",
       "stars": 814
     }
   ]
