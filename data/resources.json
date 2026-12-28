@@ -16,8 +16,8 @@
       "license": "BSD-3-Clause",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 2443
+      "last_checked": "2026-12-28",
+      "stars": 2457
     },
     {
       "name": "john-rocky/coreai-model-zoo",
@@ -31,8 +31,8 @@
       "license": null,
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 470
+      "last_checked": "2026-12-28",
+      "stars": 472
     },
     {
       "name": "CYBRTRK2/coreai-model-zoo",
@@ -46,7 +46,7 @@
       "license": null,
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-28",
       "stars": 0
     },
     {
@@ -63,8 +63,8 @@
       "license": "Apache-2.0",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 1001
+      "last_checked": "2026-12-28",
+      "stars": 1004
     },
     {
       "name": "AppStorage/FoundationChat",
@@ -81,7 +81,7 @@
       "license": "MIT",
       "status": "stale",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-28",
       "stars": 0
     },
     {
@@ -99,7 +99,7 @@
       "license": null,
       "status": "stale",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-28",
       "stars": 5
     },
     {
@@ -114,7 +114,7 @@
       "license": null,
       "status": "stale",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-28",
       "stars": 0
     },
     {
@@ -129,7 +129,7 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-28",
       "stars": 17
     },
     {
@@ -144,7 +144,7 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-28",
       "stars": 1
     },
     {
@@ -159,8 +159,8 @@
       "license": "BSD-3-Clause",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 5478
+      "last_checked": "2026-12-28",
+      "stars": 5476
     },
     {
       "name": "john-rocky/CoreML-Models",
@@ -174,8 +174,8 @@
       "license": "Apache-2.0",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 1910
+      "last_checked": "2026-12-28",
+      "stars": 1913
     },
     {
       "name": "apple-aiml-research/ml-stable-diffusion",
@@ -190,8 +190,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 17965
+      "last_checked": "2026-12-28",
+      "stars": 17961
     },
     {
       "name": "apple-aiml-research/ml-ane-transformers",
@@ -205,7 +205,7 @@
       "license": null,
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-28",
       "stars": 2752
     },
     {
@@ -220,8 +220,8 @@
       "license": "Apache-2.0",
       "status": "stale",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 2746
+      "last_checked": "2026-12-28",
+      "stars": 2745
     },
     {
       "name": "likedan/Awesome-CoreML-Models",
@@ -235,8 +235,8 @@
       "license": "MIT",
       "status": "stale",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 7083
+      "last_checked": "2026-12-28",
+      "stars": 7087
     },
     {
       "name": "ml-explore/mlx-swift",
@@ -250,8 +250,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 2122
+      "last_checked": "2026-12-28",
+      "stars": 2126
     },
     {
       "name": "ml-explore/mlx-swift-lm",
@@ -268,8 +268,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 909
+      "last_checked": "2026-12-28",
+      "stars": 915
     },
     {
       "name": "ml-explore/mlx-swift-examples",
@@ -286,8 +286,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 2714
+      "last_checked": "2026-12-28",
+      "stars": 2719
     },
     {
       "name": "ggml-org/llama.cpp",
@@ -301,8 +301,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 140070
+      "last_checked": "2026-12-28",
+      "stars": 141052
     },
     {
       "name": "mlc-ai/mlc-llm",
@@ -316,8 +316,8 @@
       "license": "Apache-2.0",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 23542
+      "last_checked": "2026-12-28",
+      "stars": 23724
     },
     {
       "name": "huggingface/swift-transformers",
@@ -334,7 +334,7 @@
       "license": "Apache-2.0",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-28",
       "stars": 1370
     },
     {
@@ -352,8 +352,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 6495
+      "last_checked": "2026-12-28",
+      "stars": 6505
     },
     {
       "name": "ggml-org/whisper.cpp",
@@ -367,8 +367,8 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
-      "stars": 56314
+      "last_checked": "2026-12-28",
+      "stars": 56540
     },
     {
       "name": "tucan9389/awesome-ml-demos-with-ios",
@@ -382,7 +382,7 @@
       "license": "MIT",
       "status": "stale",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-28",
       "stars": 1292
     },
     {
@@ -397,7 +397,7 @@
       "license": "MIT",
       "status": "active",
       "added": "2026-11-21",
-      "last_checked": "2026-12-21",
+      "last_checked": "2026-12-28",
       "stars": 814
     }
   ]
